@@ -1,0 +1,300 @@
+fileFormatVersion: 2
+guid: 97942fdc16bf06d44968d4df5c628f50
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc
+    second: {fileID: 2100000, guid: d0dbe7d0e63196a4186dfc4e4620d8b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.001
+    second: {fileID: 2100000, guid: 12f5b742b16592b4286c5cc967b54672, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.002
+    second: {fileID: 2100000, guid: fec5a1c60c266184199048e3989d2705, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.003
+    second: {fileID: 2100000, guid: 5582887e3c5e9da4eb453c7abadae125, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.004
+    second: {fileID: 2100000, guid: 0b81866879c3f1646b6322fc4498e043, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.005
+    second: {fileID: 2100000, guid: 7e00a68df701c1f49af2c9e91222c931, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.006
+    second: {fileID: 2100000, guid: a73bd6202ddf56c4c85bd2b63bc8ad84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.007
+    second: {fileID: 2100000, guid: 07a219b96a92cff46af21204bd8fe37e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.008
+    second: {fileID: 2100000, guid: 16cf69f4cb346094d90c0a8ecab46d9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.009
+    second: {fileID: 2100000, guid: a1773cdb8ded02240a60b553d9d9e85e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.010
+    second: {fileID: 2100000, guid: c494b723439443745af6c9883f1c1c5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.011
+    second: {fileID: 2100000, guid: 15a2e62aeda7ec7499c45dcbe1a19282, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.012
+    second: {fileID: 2100000, guid: 42151dd7c8abecd40b614eaa37d0e2bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.013
+    second: {fileID: 2100000, guid: 5c22baf43a24e85478dffac21bedc342, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.014
+    second: {fileID: 2100000, guid: 4a75f4a75a53b2b42bd764f0d32db035, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.015
+    second: {fileID: 2100000, guid: 3238a9b75d92fbe47bced3bfe80e16a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.016
+    second: {fileID: 2100000, guid: 9f7c867451e0ec84f80ce38393da238a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.017
+    second: {fileID: 2100000, guid: 22a1dc5229698464dbcfacd2aa83da8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.018
+    second: {fileID: 2100000, guid: 1946cda8c36734149b6ceedcc80d4897, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.019
+    second: {fileID: 2100000, guid: 931349b392eddc14795a7e11a3482c93, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.020
+    second: {fileID: 2100000, guid: d1dc7e1db2e2a6b41bbe0eb66b7616aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.021
+    second: {fileID: 2100000, guid: 25eb2d5adc18c68409c82b31d680d5e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.022
+    second: {fileID: 2100000, guid: 7de7b07e240ba90439a7b7c804201d59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.023
+    second: {fileID: 2100000, guid: 8d95cbec7994ce24c943e463a7603ec1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.024
+    second: {fileID: 2100000, guid: c293d33e5db0e5944a56568387f529f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.025
+    second: {fileID: 2100000, guid: 47f5ee61e8f050e439e5e287d8ce89de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.026
+    second: {fileID: 2100000, guid: 2399151c7f1647849bf0429b092e7780, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.027
+    second: {fileID: 2100000, guid: 72aa3bbb79b439f45bc456e74831a3c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.028
+    second: {fileID: 2100000, guid: 608dc4908946d2d4c9443c2fe7b88996, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.029
+    second: {fileID: 2100000, guid: d1a7b6ebd197d214d8dbe7b1b6fa52e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.030
+    second: {fileID: 2100000, guid: 5163d4789dc16c448bf5a4f03db1c5a3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.031
+    second: {fileID: 2100000, guid: 9d0762166499b564da9522ecc8a6aded, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.032
+    second: {fileID: 2100000, guid: a9d2cdeb72a125d4ba5de37331a70cd6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.033
+    second: {fileID: 2100000, guid: bba09383032b5a14c9f762f667113f4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.034
+    second: {fileID: 2100000, guid: 6cff74687497d5b4f8fe856a8700199b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Banc.035
+    second: {fileID: 2100000, guid: 32c3f800a84e058478ceb72a2c4e6e92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Pilier
+    second: {fileID: 2100000, guid: 84b023b744ec6154fb0867a6c0b7408b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Materiau_Toit
+    second: {fileID: 2100000, guid: 54777c41411eb8447b63f14817d9785f, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 2
+    addColliders: 1
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
